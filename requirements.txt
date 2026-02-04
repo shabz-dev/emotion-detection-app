@@ -1,0 +1,8 @@
+tensorflow
+keras
+opencv-python
+streamlit
+numpy
+pillow
+plotly
+matplotlib
